@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Medical Appointment Chatbot - AI-powered healthcare scheduling with Dialogflow and Google Sheets">
+    <title>Medical Appointment Chatbot | Smart Healthcare Scheduling</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header/Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <span class="logo-icon">🏥</span>
+                    <span class="logo-text">MediBot</span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                    <li><a href="#benefits" class="nav-link">Benefits</a></li>
+                    <li><a href="#technology" class="nav-link">Technology</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">Smart Appointment Scheduling Made Simple</h1>
+                <p class="hero-subtitle">Experience the future of medical appointment booking with our AI-powered chatbot using Dialogflow and Google Sheets</p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="openDemo()">Try Demo</button>
+                    <button class="btn btn-secondary" onclick="scrollToSection('how-it-works')">Learn More</button>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">24/7</span>
+                        <span class="stat-label">Availability</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">95%</span>
+                        <span class="stat-label">Accuracy</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">Real-Time</span>
+                        <span class="stat-label">Updates</span>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="chatbot-preview">
+                    <div class="chat-header">
+                        <span class="chat-status">●</span> MediBot Assistant
+                    </div>
+                    <div class="chat-messages">
+                        <div class="message bot-message">Hello! I can help you book an appointment. Which doctor would you like to see?</div>
+                        <div class="message user-message">Dr. Smith, please</div>
+                        <div class="message bot-message">Great! Dr. Smith is available. What date works for you?</div>
+                    </div>
+                    <div class="chat-input-demo">
+                        <input type="text" placeholder="Type your message..." disabled>
+                        <button>Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<iframe height="430" width="350" src="https://bot.dialogflow.com/86c7c80e-bc24-4d91-b7f7-d70dbefec1a3"></iframe>
+    <!-- About Section -->
+    <section class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Intelligent Healthcare Scheduling</h2>
+                <p class="section-description">A smart chatbot solution that streamlines medical appointment booking through natural language processing and real-time data validation with Dialogflow and Google Sheets integration.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Key Features</h2>
+                <p class="section-description">Powerful capabilities designed for modern healthcare scheduling</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card" data-aos="fade-up">
+                    <div class="feature-icon">💬</div>
+                    <h3 class="feature-title">User Interaction</h3>
+                    <p class="feature-description">Patients can initiate conversations to schedule appointments with specific doctors listed in your Google Sheets</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="feature-icon">✓</div>
+                    <h3 class="feature-title">Data Validation</h3>
+                    <p class="feature-description">The bot intelligently validates user input against available doctor schedules and specialties stored in the sheet</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="feature-icon">📅</div>
+                    <h3 class="feature-title">Automated Booking</h3>
+                    <p class="feature-description">Upon confirmation, new appointment details are automatically written back to the Google Sheet, providing a real-time overview for clinic staff</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="feature-icon">🔄</div>
+                    <h3 class="feature-title">Real-Time Updates</h3>
+                    <p class="feature-description">Seamless integration with Google Sheets ensures clinic staff always have the latest appointment information</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="feature-icon">🤖</div>
+                    <h3 class="feature-title">AI-Powered NLP</h3>
+                    <p class="feature-description">Advanced Dialogflow integration understands patient intent in natural conversation with context awareness</p>
+                </div>
+                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+                    <div class="feature-icon">🔒</div>
+                    <h3 class="feature-title">Secure & Private</h3>
+                    <p class="feature-description">HIPAA-compliant security with end-to-end encryption and secure data handling for patient privacy</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section id="how-it-works" class="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">How It Works</h2>
+                <p class="section-description">Simple, efficient workflow from conversation to confirmation</p>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">1</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Start Conversation</h3>
+                        <p class="timeline-description">Patients initiate a chat with our intelligent bot to request an appointment with their preferred doctor</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">2</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Smart Validation</h3>
+                        <p class="timeline-description">The system validates availability against doctor schedules and specialties in real-time using Google Sheets</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-right">
+                    <div class="timeline-number">3</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Instant Confirmation</h3>
+                        <p class="timeline-description">Appointment details are automatically recorded and confirmed with patient notification</p>
+                    </div>
+                </div>
+                <div class="timeline-item" data-aos="fade-left">
+                    <div class="timeline-number">4</div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">Live Updates</h3>
+                        <p class="timeline-description">Clinic staff receive immediate updates via Google Sheets integration for seamless coordination</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Our Solution?</h2>
+                <p class="section-description">Powerful advantages for healthcare providers and patients</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card" data-aos="zoom-in">
+                    <div class="benefit-header">
+                        <span class="benefit-number">01</span>
+                        <h3 class="benefit-title">Accelerated Development</h3>
+                    </div>
+                    <p class="benefit-description">Build and deploy functional chatbots rapidly, even with minimal coding knowledge, leveraging intuitive platforms and pre-built components</p>
+                </div>
+                <div class="benefit-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="benefit-header">
+                        <span class="benefit-number">02</span>
+                        <h3 class="benefit-title">Dynamic Scalability</h3>
+                    </div>
+                    <p class="benefit-description">Effortlessly scale your chatbot's capabilities and behaviour by simply updating your Google Sheet, ensuring adaptability to changing needs</p>
+                </div>
+                <div class="benefit-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="benefit-header">
+                        <span class="benefit-number">03</span>
+                        <h3 class="benefit-title">Continuous Improvement</h3>
+                    </div>
+                    <p class="benefit-description">Utilise fallback intents to identify unanswered queries, enabling continuous learning and refinement of your bot's understanding over time</p>
+                </div>
+                <div class="benefit-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="benefit-header">
+                        <span class="benefit-number">04</span>
+                        <h3 class="benefit-title">Leverage Resources</h3>
+                    </div>
+                    <p class="benefit-description">Maximise efficiency by using Dialogflow's prebuilt agents, connectors, and integrations for faster deployment and enhanced functionality</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack Section -->
+    <section id="technology" class="technology">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Built With Modern Technology</h2>
+                <p class="section-description">Powered by industry-leading platforms and frameworks</p>
+            </div>
+            <div class="tech-grid">
+                <div class="tech-card" data-aos="flip-left">
+                    <div class="tech-icon">🧠</div>
+                    <h3 class="tech-name">Dialogflow ES/CX</h3>
+                    <p class="tech-description">Google's advanced NLP platform for natural language understanding</p>
+                </div>
+                <div class="tech-card" data-aos="flip-left" data-aos-delay="100">
+                    <div class="tech-icon">📊</div>
+                    <h3 class="tech-name">Google Sheets</h3>
+                    <p class="tech-description">Real-time data storage and management system</p>
+                </div>
+                <div class="tech-card" data-aos="flip-left" data-aos-delay="200">
+                    <div class="tech-icon">🐍</div>
+                    <h3 class="tech-name">Python Flask</h3>
+                    <p class="tech-description">Powerful web framework for backend API development</p>
+                </div>
+                <div class="tech-card" data-aos="flip-left" data-aos-delay="300">
+                    <div class="tech-icon">⚡</div>
+                    <h3 class="tech-name">Google Apps Script</h3>
+                    <p class="tech-description">Webhook integration and automation scripting</p>
+                </div>
+                <div class="tech-card" data-aos="flip-left" data-aos-delay="400">
+                    <div class="tech-icon">🌐</div>
+                    <h3 class="tech-name">HTML/CSS/JavaScript</h3>
+                    <p class="tech-description">Modern web technologies for responsive interfaces</p>
+                </div>
+                <div class="tech-card" data-aos="flip-left" data-aos-delay="500">
+                    <div class="tech-icon">🔌</div>
+                    <h3 class="tech-name">SheetDB API</h3>
+                    <p class="tech-description">RESTful API access to Google Sheets data</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Demo CTA Section -->
+    <section class="demo-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">Ready to Transform Your Appointment Scheduling?</h2>
+                <p class="cta-description">Join healthcare providers worldwide who trust our AI-powered solution</p>
+                <div class="cta-buttons">
+                    <button class="btn btn-light btn-large" onclick="openDemo()">Get Started Free</button>
+                    <button class="btn btn-outline btn-large" onclick="scrollToSection('contact')">Contact Sales</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-description">Have questions? We're here to help!</p>
+            </div>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-card">
+                        <div class="contact-icon">📧</div>
+                        <h3>Email</h3>
+                        <p>appointments@medibot.com</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📞</div>
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">📍</div>
+                        <h3>Address</h3>
+                        <p>123 Medical Center Drive, Suite 100</p>
+                    </div>
+                    <div class="contact-card">
+                        <div class="contact-icon">🕐</div>
+                        <h3>Hours</h3>
+                        <p>Mon-Fri: 8:00 AM - 6:00 PM</p>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-large">Send Message</button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <p>✓ Thank you! Your message has been sent successfully.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏥</span>
+                        <span class="logo-text">MediBot</span>
+                    </div>
+                    <p class="footer-description">Intelligent appointment scheduling powered by Dialogflow and Google Sheets</p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#features" class="footer-link">Features</a></li>
+                        <li><a href="#how-it-works" class="footer-link">How It Works</a></li>
+                        <li><a href="#benefits" class="footer-link">Benefits</a></li>
+                        <li><a href="#technology" class="footer-link">Technology</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Resources</h3>
+                    <ul class="footer-links">
+                        <li><a href="#" class="footer-link">Documentation</a></li>
+                        <li><a href="#" class="footer-link">API Reference</a></li>
+                        <li><a href="#" class="footer-link">Support</a></li>
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Connect</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">LinkedIn</a>
+                        <a href="#" class="social-link">YouTube</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 MediBot - Medical Appointment Chatbot. Built with Dialogflow & Google Sheets | Tech Titans Team</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="https://www.gstatic.com/dialogflow-console/fast/messenger/bootstrap.js?v=1"></script>
+<df-messenger
+  intent="WELCOME"
+  chat-title="SupportBot"
+  agent-id="86c7c80e-bc24-4d91-b7f7-d70dbefec1a3"
+  language-code="en"
+></df-messenger>
+</body>
+</html>
